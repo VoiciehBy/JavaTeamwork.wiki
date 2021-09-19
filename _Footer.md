@@ -1,1 +1,1 @@
-P.S. Add MariaDB or MySql Connector to tomcat lib directory.
+P.S. Add MariaDB or MysQL Connector to tomcat lib directory.
